@@ -1,0 +1,20 @@
+/* Shared card look */
+.silver-card {
+  background: #e5e7eb;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+/* Center helper */
+.center-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Page heading */
+.page-title {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,90 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  height: 64px;
+  background: linear-gradient(90deg, #0a2a5e, #0d3b80);
+  display: flex;
+  align-items: center;          /* vertical alignment FIX */
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* LEFT SIDE */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* HAMBURGER */
+.hamburger {
+  font-size: 22px;
+  background: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* APP NAME */
+.app-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;               /* FORCE visible */
+  margin: 0;                    /* REMOVE default h1 margin */
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* LOGOUT */
+.logout-btn {
+  background: #ff5c5c;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== DRAWER ===== */
+.drawer {
+  position: fixed;
+  top: 64px;
+  left: -260px;
+  width: 260px;
+  height: calc(100vh - 64px);
+  background: #e6e8ec;
+  transition: left 0.3s ease;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 1000;
+}
+
+.drawer.open {
+  left: 0;
+}
+
+.drawer p {
+  margin: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.drawer p:hover {
+  font-weight: 600;
+}
+
+.drawer-bottom {
+  margin-top: auto;
+  border-top: 1px solid #aaa;
+  padding-top: 12px;
+}
+
+/* PAGE CONTENT */
+.page-content {
+  margin-top: 64px;
+  padding: 20px;
+}
